@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd">
+         
+    <AR-PACKAGES>
+        <AR-PACKAGE>
+            <SHORT-NAME>Communication</SHORT-NAME>
+            <ELEMENTS>
+                <SERVICE-INTERFACE>
+                    <SHORT-NAME>MyServiceInterface</SHORT-NAME>
+                </SERVICE-INTERFACE>
+                
+                <SERVICE-INSTANCE>
+                    <SHORT-NAME>MyServiceInstance</SHORT-NAME>
+                </SERVICE-INSTANCE>
+                
+                <P-PORT>
+                    <SHORT-NAME>MyProvidedPort</SHORT-NAME>
+                    <PROVIDED-INTERFACE-REF>/Communication/MyServiceInterface</PROVIDED-INTERFACE-REF>
+                </P-PORT>
+                
+                <R-PORT>
+                    <SHORT-NAME>MyRequiredPort</SHORT-NAME>
+                    <REQUIRED-INTERFACE-REF>/Communication/MyServiceInterface</REQUIRED-INTERFACE-REF>
+                </R-PORT>
+            </ELEMENTS>
+        </AR-PACKAGE>
+        
+        <AR-PACKAGE>
+            <SHORT-NAME>Execution</SHORT-NAME>
+            <ELEMENTS>
+                <MACHINE>
+                    <SHORT-NAME>ECU_001</SHORT-NAME>
+                </MACHINE>
+                
+                <PROCESS>
+                    <SHORT-NAME>Process_001</SHORT-NAME>
+                </PROCESS>
+                
+                <FUNCTION-GROUP>
+                    <SHORT-NAME>FunctionGroup_001</SHORT-NAME>
+                </FUNCTION-GROUP>
+            </ELEMENTS>
+        </AR-PACKAGE>
+    </AR-PACKAGES>
+</AUTOSAR>

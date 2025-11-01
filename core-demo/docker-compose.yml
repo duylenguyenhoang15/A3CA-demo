@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  a3ca-core:
+    build: .
+    volumes:
+      - ./src:/app/src
+      - ./data:/app/data
+      - ./pyproject.toml:/app/pyproject.toml
+      - ./poetry.lock:/app/poetry.lock
+    working_dir: /app
+    environment:
+      - PYTHONPATH=/app/src
+    stdin_open: true
+    tty: true
+    # Thêm dòng này cho Windows
+    platform: linux/amd64
